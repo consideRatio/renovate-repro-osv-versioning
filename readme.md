@@ -21,4 +21,4 @@ Run Renovate on this repository with `LOG_LEVEL=debug` and `RENOVATE_DRY_RUN=loo
 
 ## Link to the Renovate PR
 
-https://github.com/consideRatio/renovate/pull/1
+https://github.com/renovatebot/renovate/pull/48718
