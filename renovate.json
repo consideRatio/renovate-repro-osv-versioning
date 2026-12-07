@@ -1,0 +1,12 @@
+{
+  "osvVulnerabilityAlerts": true,
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["Cargo.lock"],
+      "matchStrings": ["name = \"(?<depName>serde_json)\"\\nversion = \"(?<currentValue>.+)\""],
+      "datasourceTemplate": "crate",
+      "versioningTemplate": "semver"
+    }
+  ]
+}
